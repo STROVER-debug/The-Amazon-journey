@@ -1,0 +1,6 @@
+{
+  "objects": [
+    { "type": "barrel", "x": 25, "z": 4 },
+    { "type": "tree", "x": 15, "z": 22 }
+  ]
+}
